@@ -5,10 +5,9 @@
  * - ExerciseDB API
  */
 
-require('dotenv').config()
-
-const axios = require('axios')
-const { PrismaClient } = require('@prisma/client')
+import 'dotenv/config';
+import axios from 'axios';
+import { PrismaClient } from '@prisma/client';
 
 // --------------------------------------
 // Prisma Client (NO NEON ADAPTER)
